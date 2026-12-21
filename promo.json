@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "label": "New Year Promotion",
+  "description": "Mention the code to get 10% off your first project.",
+  "code": "NEWYEAR27",
+  "startsAt": "2026-12-25T00:00:00+06:30",
+  "endsAt": "2027-01-31T23:59:59+06:30"
+}
